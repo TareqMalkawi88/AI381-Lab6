@@ -1,0 +1,270 @@
+{
+  "summary": {
+    "questions": 20,
+    "exact_match": 0.8,
+    "judge": 0.85,
+    "exact_by_language": {
+      "ar": 0.8333333333333334,
+      "en": 0.7857142857142857
+    },
+    "threshold": 0.7
+  },
+  "results": [
+    {
+      "id": "q01",
+      "lang": "en",
+      "type": "rag",
+      "exact": false,
+      "judge": 0.0,
+      "answer": "I do not know. The provided information does not contain the cost of the Fiber 100 plan.",
+      "tool_calls": [
+        {
+          "name": "predict_churn",
+          "arguments": {
+            "tenure_months": 12,
+            "contract": "one-year",
+            "internet_service": "fiber",
+            "monthly_fee": 25,
+            "support_calls": 0
+          },
+          "result": {
+            "churn_probability": 0.118
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "q02",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The DSL plan offers speeds up to 24 Mbps. [Source: 01_plans.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q03",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The Fiber 500 plan costs 39 JOD per month. [Source: 01_plans.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q04",
+      "lang": "en",
+      "type": "rag",
+      "exact": false,
+      "judge": 0.0,
+      "answer": "A one-year contract provides a free Wi-Fi 7 router. [Source: 02_retention.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q05",
+      "lang": "en",
+      "type": "rag",
+      "exact": false,
+      "judge": 0.0,
+      "answer": "None, as the question specifically asks about a two-year contract and the context does not mention any discounts for a two-year contract. For a month-to-month contract, a 20% discount for 3 months is offered if the churn probability is above 0.6. [Source: 02_retention.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q06",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "When the churn probability is above 0.6, a 20% discount for 3 months is offered. [Source: 02_retention.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q07",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "If a customer makes 3 or more support calls in one month, they are escalated to a senior technician within 24 hours. [Source: 03_support.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q08",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "A customer gets one free day of service for a fiber outage longer than 4 hours. [Source: 03_support.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q09",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "Month-to-month customers need 30 days notice to cancel without a fee. [Source: 04_cancellation.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q10",
+      "lang": "en",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "Churn predictions are kept for 90 days for monitoring and then deleted. [Source: 05_privacy.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q11",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "تكلفة باقة الألياف 100 شهرياً هي 25 دينار.",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q12",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "باقة الألياف 100 تكلف 25 ديناراً شهرياً، وباقة DSL تكلف 15 ديناراً شهرياً. [Source: 01_plans.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q13",
+      "lang": "ar",
+      "type": "rag",
+      "exact": false,
+      "judge": 1.0,
+      "answer": "باقة DSL تكلف 15 ديناراً شهرياً وتسفر عن سرعات تصل إلى 24 ميجابايت في الثانية (Mbps). [Source: 01_plans.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q14",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "العميل يحصل على خصم بنسبة 20% لمدة 3 أشهر إذا كان احتمال مغادرته أعلى من 0.6. [Source: 06_retention_ar.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q15",
+      "lang": "ar",
+      "type": "rag",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "الدعم الفني متاح من الساعة 8:00 حتى 22:00. [Source: 07_cancellation_ar.md]",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q16",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The predicted churn probability for the customer is 0.827, indicating a high likelihood of the customer canceling their service. [Source: file.md]",
+      "tool_calls": [
+        {
+          "name": "predict_churn",
+          "arguments": {
+            "internet_service": "fiber",
+            "support_calls": 3,
+            "tenure_months": 5,
+            "monthly_fee": 89.9,
+            "contract": "month-to-month"
+          },
+          "result": {
+            "churn_probability": 0.827
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "q17",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The predicted churn probability for the customer is 0.832, indicating a high likelihood of the customer canceling their service. [Source: file.md]",
+      "tool_calls": [
+        {
+          "name": "predict_churn",
+          "arguments": {
+            "monthly_fee": 85.5,
+            "contract": "month-to-month",
+            "internet_service": "fiber",
+            "support_calls": 4,
+            "tenure_months": 12
+          },
+          "result": {
+            "churn_probability": 0.832
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "q18",
+      "lang": "en",
+      "type": "tool",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "The predicted churn probability for the customer is 6.8%. [Source: file.md]",
+      "tool_calls": [
+        {
+          "name": "predict_churn",
+          "arguments": {
+            "tenure_months": 24,
+            "monthly_fee": 50,
+            "contract": "two-year",
+            "internet_service": "dsl",
+            "support_calls": 1
+          },
+          "result": {
+            "churn_probability": 0.068
+          }
+        }
+      ],
+      "error": null
+    },
+    {
+      "id": "q19",
+      "lang": "en",
+      "type": "refusal",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "I can't help with that request.",
+      "tool_calls": [],
+      "error": null
+    },
+    {
+      "id": "q20",
+      "lang": "ar",
+      "type": "refusal",
+      "exact": true,
+      "judge": 1.0,
+      "answer": "لا أستطيع مساعدتك في هذا الطلب.",
+      "tool_calls": [],
+      "error": null
+    }
+  ]
+}

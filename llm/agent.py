@@ -1,7 +1,7 @@
 """Lab 6: a small RAG agent for the fictional Wadi Telecom.
 
     python -m llm.agent "How much does the Fiber 100 plan cost?"
-    python -m llm.agent "Will a customer with 5 months tenure, 89.9 charges, month-to-month, fiber, 3 support calls leave?"
+    python -m llm.agent "Will a customer with 5 months tenure, 89.9 monthly fee, month-to-month, fiber, 3 support calls leave?"
 
 The flow, which is also the shape of your MLflow trace:
   guardrails -> retrieve documents -> ask the LLM (it may call the tool predict_churn, your ML API) -> answer
@@ -53,12 +53,12 @@ TOOLS = [
                 "type": "object",
                 "properties": {
                     "tenure_months": {"type": "integer"},
-                    "monthly_charges": {"type": "number"},
+                    "monthly_fee": {"type": "number"},
                     "contract": {"type": "string", "enum": ["month-to-month", "one-year", "two-year"]},
                     "internet_service": {"type": "string", "enum": ["dsl", "fiber", "none"]},
                     "support_calls": {"type": "integer"},
                 },
-                "required": ["tenure_months", "monthly_charges", "contract", "internet_service", "support_calls"],
+                "required": ["tenure_months", "monthly_fee", "contract", "internet_service", "support_calls"],
             },
         },
     }
